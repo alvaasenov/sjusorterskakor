@@ -1,19 +1,352 @@
 <!DOCTYPE html>
 <html lang="sv">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Min webbplats</title>
-    <link rel="stylesheet" href="assets/css/style.css" />
-  </head>
-  <body>
-    <h1>Hej världen!</h1>
-    <p>
-      Det här är din startsida. Redigera <code>index.html</code> och
-      <code>assets/css/style.css</code> för att börja bygga din webbplats.
-    </p>
+    <head>
+        <!--utf-8 för att kunna använda alla tecken-->
+        <meta charset="utf-8">
+        <title>Sju sorters kakor</title>
+        <!--laddat ner typsnitt till stilsättning-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Spicy+Rice&display=swap" rel="stylesheet">       <!--kopplar ihop css till html-->
+        <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+    <body>
+        <!--Header, sidhuvud för rubrik och beskrivning av innehållet som finns på min webbsida-->
+        <header>
+            <!--div grupperar innehåll-->
+            <div class="sidhuvud">
+                <div class="logotyp">
+                    <img src="Bilder/logotyp.png" alt="Sju sorters kakor">
+                </div>
+                 <!--H1 är sidans viktigaste rubrik som beskriver hela innehållet-->
+                <h1>Sju sorters kakor</h1>
+                <div class="tomrum"></div>
+            </div>
+            </header>
+            <div class="introduktion">
+    <img src="Bilder/dark-dough-chess-pexels-nicole-michalou-6061579.webp"
+    alt="Deg som knådas">
+    <div class="introduktionstext">
+        <p>Att bjuda på sju sorters kakor är en klassisk svensk fikatradition och syftar på det minsta antalet kaksorter som etiketten tidigare föreskrev att kakfatet ska innehålla. Tanken är att erbjuda ett varierat urval av småkakor så att det finns något för olika smaker: spröda, mjuka, chokladiga, kryddiga och fruktiga kakor. Utöver småkakorna serveras även vetebröd och tårta. Traditionen förknippas ofta med kafferep och högtider men passar lika bra till vardagsfika eller kalas och har funnits sedan 1800-talet.</p>
+        <p>På den här sidan finns recept på sju småkakor att prova på!</p>
+    </div>
+    <img src="Bilder/almonds-pexels-lorena-galeano-2236980-5254826.webp"
+    alt="Mandlar i en skål">
+</div>
+        <!--Nav för att läsaren ska kunna navigera till recepten via länkar-->
+         <nav>
+            <p>Klicka för att komma direkt till receptet</p>
+            <!--ul för att skapa punktlista med länkar, -->
+            <ul>
+                <!--a href är till för att skapa länkar-->
+            <li><a href="#drommar">Drömmar</a></li>
+            <li><a href="#finskapinnar">Finska pinnar</a></li>
+            <li><a href="#hallongrottor">Hallongrottor</a></li>
+            <li><a href="#kolasnittar">Kolasnittar</a></li>
+            <li><a href="#schackrutor">Schackrutor</a></li>
+            <li><a href="#chocolatechipcookies">Chocolate Chip Cookies</a></li>
+            <li><a href="#morotskaka">Morotskaka</a></li>
+            </ul>
+         </nav>
+         <!--Main är sidans huvudinnehåll och består av sju olika recept på kakor-->
+         <main>
+            <!--Article för att strukturera upp innehållet och delar upp recepten i sektioner. Section id är för att länken i menyn ska fungera-->
+            <article id="drommar">
+                <!--H2 för att dela upp innehållet tydligt, viktig rubrik som visar vad sektionen handar om-->
+                <div class="receptintro">
+        <h2>Drömmar</h2>
+        <p>Drömmar är mycket spröda småkakor med mild vaniljsmak som är lätta att baka. Hjorthornssalt gör att kakorna får sin karakteristiskt porösa och ljuvligt frasiga konsistens.</p>
+                </div>
+        <p class="antal-kakor">40-45 kakor</p>
+        <!--H3 för att dela upp innehållet ytterligare-->
+        <div class="ingredienser">
+        <h3>Ingredienser</h3>
+        <!--ul och ol för att skapa punkt- och numrerade listor-->
+        <ul>
+            <li>100g smör</li>
+            <li>3dl strösocker</li>
+            <li>1dl rapsolja</li>
+            <li>2tsk vaniljsocker</li>
+            <li>1tsk hjorthonssalt</li>
+            <li>4dl vetemjöl</li>
+        </ul>
+        </div>
+        <div class="instruktioner">
+        <h3>Gör så här</h3>
+        <ol>
+            <li>Sätt ugnen på 150°C</li>
+            <li>Rör smör och socker mjukt.</li>
+            <li> Tillsätt oljan, lite i taget, under vispning.</li>
+            <li>Blanda vaniljsocker och hjorthornssalt med lite av mjölet och rör ned blandningen i smeten. Tillsätt sedan resten av mjölet.</li>
+            <li>Rulla små bollar av degen och lägg dem på plåtar med bakplåtspapper.</li>
+            <li>Grädda mitt i ugnen i cirka 15-20 minuter och låt kallna på plåten.</li>
+        </ol>
+        </div>
+        <div class="receptbild">
+            <img src="Bilder/drommar.webp" alt="Drömmar">
+            </div>
+            </article>
+            <article id="finskapinnar">
+                <div class="receptintro">
+                <h2>Finska pinnar</h2>
+                <p>Finska pinnar är spröda mördegskakor med mandel och pärlsocker på toppen. Trots namnet är de en välkänd klassiker på svenska kakfat.</p>
+                </div>
+                <p class="antal-kakor">Ca 60 kakor</p>
+                <div class="ingredienser">
+                <h3>Ingredienser</h3>
+                <ul>
+                    <li>200g smör</li>
+                    <li>1dl strösocker</li>
+                    <li>4,5dl vetemjöl</li>
+                    <li>1tsk vaniljsocker</li>
+                    <li>1dl mandelmjöl</li>
+                    <li>1 äggvita</li>
+                </ul>
+                <!--H4 för att dela upp innehåll ytterligare, inte lika viktig rubrik som ingredienser och instruktioner-->
+                <h4>Garnering</h4>
+                <p>Ca 1dl hackad sötmandel och 2msk pärlsocker</p>
+                </div>
+                <div class="instruktioner">
+                <h3>Gör så här</h3>
+                <ol>
+                    <li>Sätt ugnen på 175°C</li>
+                    <li>Blanda mandelmjöl, vetemjöl och socker och arbeta ihop med tärnat smör till en deg. Låt vila i kylskåp ca 30 minuter</li>
+                    <li>Dela degen i 8 delar och rulla varje del till en 30 cm lång längd.</li>
+                    <li>Lägg längderna på en plåt med bakplåtspapper.</li>
+                    <li>Vispa upp äggvitan lätt och pensla längderna.</li>
+                    <li>Strö över hackad sötmandel och pärlsocker och dela längderna i ca 4 cm långa bitar. Sära bitarna lite så att de inte fastnar i varandra.</li>
+                    <li>Grädda mitt i ugnen i cirka 10-12 minuter.</li>
+                </ol>
+                </div>
+                <div class="receptbild">
+                <figure>
+                    <img src="Bilder/finskapinnar.jpg" alt="Finska pinnar">
+                    <!--Figcaption för att källhänvisa en ai-genererad bild-->
+                    <figcaption>Denna bild är AI-genererad.</figcaption>
+                </figure>
+                </div>
+            </article>
+            <article id="hallongrottor">
+             <div class="receptintro">
+            <h2>Hallongrottor</h2>
+            <p>Hallongrottor är mördegskakor med en liten grop fylld med ljuvlig hallonsylt. De är både enkla att baka och uppskattade på kakfatet.</p>
+             </div>
+            <p class="antal-kakor">20-24 kakor</p>
+            <div class="ingredienser">
+            <h3>Ingredienser</h3>
+            <ul>
+                <li>200 g smör eller margarin</li>
+                <li>1dl strösocker</li>
+                <li>2tsk vaniljsocker</li>
+                <li>4,5dl vetemjöl</li>
+                <li>1tsk bakpulver</li>
+                <li>1dl fast hallonsylt</li>
+            </ul>
+            </div>
+            <div class="instruktioner">
+            <h3>Gör så här</h3>
+            <ol>
+                <li>Sätt ugnen på 200°C</li>
+                <li>Arbeta snabbt ihop smör, socker, vaniljsocker, vetemjöl och bakpulver till en deg. Gärna i matberedare.</li>
+                <li>Rulla degen till små bollar och lägg dem i små kakformar ca 5 cm i diameter.</li>
+                <li>Gör en grop i varje kaka med ett finger eller skaftet på en sked.</li>
+                <li>Fyll groparna med hallonsylt.</li>
+                <li>Grädda i cirka 12–15 minuter och låt sedan svalna på galler.</li>
+            </ol>
+            </div>
+            <div class="receptbild">
+            <figure>
+                <img src="Bilder/Hallongrottor-chatgpt-bild.webp" alt="Hallongrottor">
+                <figcaption>Denna bild är AI-genererad.</figcaption>
+            </figure>
+            </div>
+            </article>
+            <article id="kolasnittar">
+                <div class="receptintro">
+                <h2>Kolasnittar</h2>
+                <p>Kolasnittar är avlånga lite sega småkakor med smak av sirap och vanilj. De skärs i sneda bitar direkt när de kommer ut ur ugnen.</p>
+                </div>
+                <p class="antal-kakor">20 kakor</p>
+                <div class="ingredienser">
+                <h3>Ingredienser</h3>
+                <ul>
+                    <li>100g smör</li>
+                    <li>1dl strösocker</li>
+                    <li>2msk mörk sirap</li>
+                    <li>2,5dl vetemjöl</li>
+                    <li>1tsk bakpulver</li>
+                    <li>1tsk vaniljsocker</li>
+                </ul>
+                </div>
+                <div class="instruktioner">
+                <h3>Gör så här</h3>
+                <ol>
+                    <li>Sätt ugnen på 175 °C.</li>
+                    <li>Rör smör, socker och sirap mjukt.</li>
+                    <li>Blanda vetemjöl, bakpulver och vaniljsocker. Arbeta sedan ihop med smörsmeten till en deg.</li>
+                    <li>Dela degen i två delar och rulla dem till längder ca 40 cm långa.</li>
+                    <li>Lägg längderna på en plåt med bakpltåspapper och platta till dem.</li>
+                    <li>Grädda mitt i ugnen cirka 12 minuter.</li>
+                    <li>Låt kakorna svalna något och skär längderna i sneda bitar medan de fortfarande är varma.</li>
+                </ol>
+                </div>
+                <div class="receptbild">
+                <figure>
+                    <img src="Bilder/kolasnittar-chatgpt-bild.jpg" alt="Kolasnittar">
+                    <figcaption>Denna bild är AI-genererad.</figcaption>
+                </figure>
+                </div>
+            </article>
+            <article id="schackrutor">
+                <div class="receptintro">
+                <h2>Schackrutor</h2>
+                <p>Schackrutor är klassiska småkakor med ett dekorativt rutmönster av ljus och chokladsmakande mördeg. Kakorna blir spröda och ser mycket läckra ut på kakfatet. De imponerar med sitt utseende men är väldigt enkla att baka.</p>
+                </div>
+                <p class="antal-kakor">Ca 50 kakor</p>
+                <div class="ingredienser">
+                <h3>Ingredienser</h3>
+                <ul>
+                    <li>200g osaltat smör</li>
+                    <li>1dl strösocker</li>
+                    <li>4,5dl vetemjöl</li>
+                </ul>
+                <!--p för att tydliggöra att detta är två olika degar med olika ingredienser, därav inte med i den gemensamma ingredienslistan-->
+                <p>Ljus deg: 2tsk vaniljsocker</p>
+                <p>Mörk deg: 2msk kakao</p>
+                </div>
+                <div class="instruktioner">
+                <h3>Gör så här</h3>
+                <ol>
+                    <li>Ta fram smöret så att det hinner bli rumsvarmt.</li>
+                    <li>Vispa ihop smör och socker till en jämn smet.</li>
+                    <li>Tillsätt vetemjöl, lite i taget, och fortsätt röra tills det blir stora smulor.</li>
+                    <li>Dela degen i två lika stora delar.</li>
+                    <li>Arbeta in kakaon i den ena delen och vaniljsocker i den andra så att du får en ljus och en mörk deg.</li>
+                    <li>Dela degarna dem i två delar så du får två ljusa och två mörka delar.</li>
+                    <li>Rulla ut till längder och tryck till dem mot bakbordet så längderna får platta kanter. Lägg dem tätt ihop, med två ovanpå de andra så de bildar ett litet schackmönster.</li>
+                    <li>Låt vila i kylen 1-2 timmar.</li>
+                    <li>Sätt ugnen på 200 °C.</li>
+                    <li>Ta fram längden och skär ca 3–4 mm tjocka skivor.</li>
+                    <li>Lägg kakorna på en plåt med bakplåtspapper och grädda mitt i ugnen i ca 8–10 minuter.</li>
+                </ol>
+                </div>
+                 <div class="receptbild">
+                <figure>
+                    <img src="Bilder/schackrutor.webp" alt="Schackrutor">
+                    <figcaption>Denna bild är AI-genererad.</figcaption>
+                </figure>
+                </div>
+            </article>
+            <article id="chocolatechipcookies">
+                <div class="receptintro">
+                <h2>Chocolate Chip Cookies</h2>
+                <p>Chocolate chip cookies är en klassisk amerikansk kaka med krispiga kanter, seg mitten och massor av choklad. Passar perfekt till alla tillfällen!</p>
+                </div>
+                <p class="antal-kakor">16 kakor</p>
+                <div class="ingredienser">
+                <h3>Ingredienser</h3>
+                <ul>
+                    <li>200g rumsvarmt smör</li>
+                    <li>1dl strösocker</li>
+                    <li>2dl farinsocker</li>
+                    <li>1tsk bakpulver</li>
+                    <li>2tsk vaniljsocker</li>
+                    <li>1 ägg</li>
+                    <li>4dl vetemjöl</li>
+                    <li>1krm salt</li>
+                    <li>150g hackad choklad</li>
+                </ul>
+                <h4>Garnering</h4>
+                <p>Hackad choklad och flingsalt</p>
+                </div>
+                <div class="instruktioner">
+                <h3>Gör så här</h3>
+                <ol>
+                    <li>Sätt ugnen på 180°C.</li>
+                    <li>Vispa ihop smör, strösocker, farinsocker, vaniljsocker och ägg till en krämig massa. </li>
+                    <li>Tillsätt resten av ingredienserna och blanda ihop till en deg. Rör sist ner chokladen.</li>
+                    <li>Dela degen i 16 bitar och forma runda bollar. </li>
+                    <li>Lägg bollarna på en plåt med bakplåtspapper och platta till bollarna lite lätt. </li>
+                    <li>Grädda kakorna mitt i ugnen i ca 12 min.</li>
+                    <li>Ta ett glas eller någon annan rund form och putta ihop kanterna på kakan så att den blir lite mindre och lite tjockare (gör detta direkt när kakorna är varma och nygräddade).</li>
+                    <li>Dekorera kakorna med hackad choklad och en nypa flingsalt medan de fortfarande är varma</li>
+                </ol>
+                <!--Strong för att markera en uppmaning till läsaren-->
+                <p><strong>Tips!</strong> Ställ in kakorna i kylen för att få en seg mitten och frasiga kanter.</p>
+                 </div>
+                <div class="receptbild">
+                <figure>
+                    <img src="Bilder/cookies.jpg" alt="chocolate chip cookies">
+                    <figcaption>Denna bild är AI-genererad.</figcaption>
+                    <!--Recept: https://lindasbakskola.se/2021/02/03/chocolate-chip-cookies/ -->
+                </figure>
+                </div>
+            </article>
+            <article id="morotskaka">
+                <div class="receptintro">
+                <h2>Morotskaka</h2>
+                <p>Morotskaka är en saftig kaka med en krämig, syrlig glasyr. Min personliga favorit som är perfekt till höstfikat!</p>
+                </div>
+                <p class="antal-kakor">10 bitar</p>
+                <div class="ingredienser">
+                <h3>Ingredienser</h3>
+                <ul>
+                    <li>3dl vetemjöl</li>
+                    <li>1tsk bakpulver</li>
+                    <li>1tsk bikarbonat</li>
+                    <li>3tsk kanel</li>
+                    <li>2tsk kardemumma</li>
+                    <li>1tsk ingefära</li>
+                    <li>1tsk salt</li>
+                    <li>3 ägg</li>
+                    <li>3dl strösocker</li>
+                    <li>3dl finrivna morötter</li>
+                    <li>1dl rapsolja</li>
+                </ul>
+                <h4>Glasyr</h4>
+                <ul>
+                    <li>300g färskorst</li>
+                    <li>100g rumsvarmt smör</li>
+                    <li>3dl florsocker</li>
+                    <li>Limeskal från 2 lime och 1msk limesaft</li>
+                </ul>
+                </div>
+                <div class="instruktioner">
+                <h3>Gör så här</h3>
+                <h4>Smet</h4>
+                <ol>
+                    <li>Sätt ugnen på 175°C.</li>
+                    <li>Skala morötterna och riv dem fint på ett rivjärn. I en bunke blandar du ihop rivna morötter, farinsocker, kanel, kardemumma och ingefära.</li>
+                    <li>I en annan bunke, vispa ägg och strösocker pösigt med elvisp. Ha sedan ner blandningen med rivna morötter och neutral olja. Blanda försiktigt ihop till en jämn smet.</li>
+                    <li>Blanda ner vaniljsocker, bakpulver och vetemjöl.</li>
+                    <li>Häll ner smeten i formen och grädda kakan i nedre delen av ugnen i 40-45 minuter. Låt sedan kakan svalna helt innan glasyren ska på.</li>
+                </ol>
+                <h4>Glasyr</h4>
+                <ol>
+                    <li>Vispa färskost och smör krämigt med elvisp.</li>
+                    <li>Blanda ner florsocker, vaniljsocker, limesaft och limeskal med slickepott.</li>
+                    <li>Bre ut glasyren över kakan och servera.</li>
+                </ol>
+                <p><strong>Tips!</strong> Blanda glasyren mjukt och försiktigt för att undvika att den blir för lös.</p>
+                 </div>
+                <div class="receptbild">
+                <figure>
+                    <img src="Bilder/morotskaka.jpg" alt="Morotskaka">
+                    <figcaption>Denna bild är AI-genererad.</figcaption>
+                    <!--Recept: https://www.ica.se/recept/morotskaka-715880/ Har ändrat receptet lite grann efter hur jag brukar göra-->
+                </figure>
+                </div>
+            </article>
 
-    <!-- Lägg dina bilder i mappen assets/images/ och visa dem så här:
-         <img src="assets/images/min-bild.jpg" alt="Beskrivning av bilden" /> -->
-  </body>
+
+</main>
+<!--Footer, dvs sidfot för att avsluta webbsidan med en avslutande text-->
+<footer>
+    <h2>Tack för besöket!</h2>
+    <p>Dessa klassiska favoritkakor passar till alla tillfällen. Välj din favorit och bjud någon du tycker om.</p>
+    <img src="Bilder/lauren-gray-ingredients-unsplash.webp" alt="Ingredienser som används till bakning">
+    <h3>Lycka till!</h3>
+</footer>
+    </body>
 </html>

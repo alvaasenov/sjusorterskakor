@@ -1,22 +1,244 @@
-body {
-  font-family:
-    system-ui,
-    -apple-system,
-    sans-serif;
-  max-width: 40rem;
-  margin: 4rem auto;
-  padding: 0 1rem;
-  line-height: 1.6;
-  color: #1a1a1a;
+/* gäller alla element, första regeln*/
+*{
+    box-sizing:border-box;
 }
-
-h1 {
-  color: #2563eb;
+/* hela hemsidan */
+body{
+    background-color: #fdf5e6;
+    color: #3e2824;
+    /* margin:0 tar bort standardmarginal */
+    margin:0;
+    font-family:'Bodoni Moda', serif;
 }
-
-code {
-  background: #f1f5f9;
-  padding: 0.1rem 0.3rem;
-  border-radius: 3px;
-  font-size: 0.95em;
+/* huvudrubriken */
+h1{
+    font-size:2.5rem;
+    font-weight:700;
+    text-align:center;
+    text-transform:uppercase;
+    font-family:"Spicy Rice", serif;
+}
+/* rubriker på recepten */
+h2{
+    font-size:2.3rem;
+    font-weight:700;
+    text-transform:uppercase;
+}
+/* rubriker för ingredienser och instruktioner */
+h3{
+    font-size:1.4rem;
+    font-weight:700;
+    text-transform:uppercase;
+}
+/* mindre underrubriker för tex toppings */
+h4{
+    font-size:1.15rem;
+    font-weight:700;
+    text-transform:uppercase;
+}
+/* brödtext och text i listorna */
+p, li {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+/* meny med länkar till recepten */
+nav{
+    background-color:#ead9c9;
+    padding:25px;
+    margin:30px 0;
+    text-align:center;
+}
+/* selektor, bara <p> i nav stilsätts */
+nav p{
+    font-weight:700;
+    margin-bottom:20px;
+}
+/* länkarna */
+nav ul{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+/* design på knapparna */
+nav a{
+    display:block;
+    background-color:#69443c;
+    color:#fdf5e6;
+    text-decoration:none;
+    padding:12px 18px;
+    border-radius:25px;
+}
+/* när muspekaren är på länken ändras bakgrundsfärgen */
+nav a:hover{
+    background-color:#a77d68;
+}
+/* när man klickar på länken */
+nav a:active{
+    background-color:#4d302b;
+}
+/* rutan för ingredienser */
+.ingredienser{
+    display:inline-block;
+    vertical-align:top;
+    width:20%;
+    min-height:400px;
+    box-sizing:border-box;
+    background-color:#eadfce;
+    padding:15px;
+    border-radius:30px;
+    margin-right:2%;
+}
+/* rutan för instruktionerna */
+.instruktioner{
+    display:inline-block;
+    vertical-align:top;
+    width:38%;
+    min-height:400px;
+    box-sizing:border-box;
+    background-color:#eadfce;
+    padding:15px;
+    border-radius:30px;
+    margin-right:2%;
+}
+/* placering av bild */
+.receptbild{
+    display:inline-block;
+    vertical-align:top;
+    width:28%;
+    height:400px;
+}
+.receptbild img{
+    width:100%;
+    border-radius:30px;
+    object-fit:cover;
+    height:400px;
+}
+figure{
+    margin:0;
+}
+/* logotyp placering och huvudrubriken */
+.sidhuvud{
+    display:flex;
+    align-items:center;
+}
+/* utrymme */
+.logotyp{
+    width:120px;
+}
+/* storlek på logotyp */
+.logotyp img{
+    width:100%;
+    height:auto;
+}
+/* huvudrubrik */
+.sidhuvud h1{
+    flex:1;
+    text-align:center;
+    margin:0;
+}
+/* tomt utrymme, behövs till höger för balans */
+.tomrum{
+    width:120px;
+}
+/* namn och beskrivning på varje recept */
+.receptintro{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    margin-bottom:20px;
+}
+/* namn på kaka */
+.receptintro h2{
+    width:350px;
+    margin:0;
+}
+/* ruta med beskrivning */
+.receptintro p{
+    width:750px;
+    box-sizing:border-box;
+    background-color:#eadfce;
+    padding:22px 28px;
+    border-radius:20px;
+    margin:0;
+}
+.antal-kakor{
+    margin-top:-20px;
+    text-transform:uppercase;
+    margin-bottom:25px;
+    font-weight:bold;
+}
+article{
+    margin-bottom:55px;
+}
+/* footer avslutar hemsidan*/
+footer{
+    background-color:#ead9c9;
+    padding:40px;
+    margin-top:50px;
+    text-align:center;
+    margin-bottom:30px;
+}
+/* rubrik i footer */
+footer h2{
+    margin-top:0;
+    text-align:center;
+}
+/* avslutande textstycke */
+footer p{
+    margin-bottom:25px;
+}
+/* bild */
+footer img{
+    width:500px;
+    height:auto;
+    border-radius:20px;
+}
+/* "lycka till" */
+footer h3{
+    margin-top:20px;
+    text-align:center;
+    margin-bottom:10px;
+}
+/* logotyp, lägg in bild mha stilmall */
+footer::after{
+    content:"";
+    display:block;
+    width:160px;
+    height:160px;
+    margin:10px auto 0;
+    background-image:url("Bilder/logotyp2.jpg");
+    background-size:contain;
+    background-repeat:no-repeat;
+    background-position:center;
+}
+/*avdelare mellan varje recept*/
+article + article{
+    border-top:2px solid #ead9c9;
+    padding-top:35px;
+    margin-top:45px;
+}
+/* text introduktion */
+.introduktion{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:2%;
+    width:94%;
+    margin:40px auto;
+}
+/* bilder vid sidan om introtext */
+.introduktion img{
+    width:18%;
+    height:260px;
+    object-fit:cover;
+    border-radius:25px;
+}
+/* text i mitten */
+.introduktionstext{
+    width:58%;
+    text-align:center;
 }
